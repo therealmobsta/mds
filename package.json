@@ -1,0 +1,7 @@
+{
+  "scripts": {
+    "build": "bash scripts/build.sh",
+    "validate": "node scripts/validate-artifact.mjs"
+  },
+  "type": "module"
+}
